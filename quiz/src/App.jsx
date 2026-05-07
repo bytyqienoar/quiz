@@ -97,7 +97,7 @@ const questions = [
   },
 
   {
-    question: "Kush e fitoi Topin e Arte ne vitin 2023?",
+    question: "Kush e fitoi Topin e Arte ne vitin 2023  222?",
     options: [
       "Erling Haaland",
       "Kylian Mbappe",
